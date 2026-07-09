@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Radio Malout - ਮਲੋਟ ਦੀ ਆਵਾਜ਼</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { text-align:center; font-family:Arial; background:#000; color:#fff; padding:10px; }
+h1 { color:#FFD700; font-size:24px; }
+button { padding:14px 22px; margin:8px; border:none; border-radius:10px; font-size:16px; cursor:pointer; font-weight:bold; width:80%; max-width:300px; }
+.play { background:#28a745; color:#fff; }
+.stop { background:#dc3545; color:#fff; }
+.req { background:#007bff; color:#fff; }
+.whats { background:#25D366; color:#fff; }
+.call { background:#fd7e14; color:#fff; }
+</style>
+</head>
+<body>
+
+<h1>RADIO MALOUT 24x7</h1>
+<p>ਮਲੋਟ ਦੀ ਆਪਣੀ ਆਵਾਜ਼</p>
+<img src="ਤੁਹਾਡੇ banner ਦਾ link ਇੱਥੇ ਪਾਓ" width="95%" style="border-radius:10px;">
+
+<br><br>
+<audio id="radioPlayer">
+  <source src="https://a7.asurahosting.com/listen/radio_malout_/radio.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+<button class="play" onclick="document.getElementById('radioPlayer').play()">▶️ PLAY</button>
+<button class="stop" onclick="document.getElementById('radioPlayer').pause()">⏹️ STOP</button>
+<br>
+<button class="req" onclick="window.open('https://a7.asurahosting.com/public/radio_malout_/requests', '_blank')">🎵 REQUEST</button>
+<br>
+<button class="whats" onclick="window.open('https://wa.me/916283042727?text=Hello%20Radio%20Malout', '_blank')">💬 WHATSAPP</button>
+<button class="call" onclick="window.open('tel:+916283042727')">📞 CALL</button>
+
+</body>
+</html>
